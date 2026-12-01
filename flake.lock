@@ -99,16 +99,16 @@
     "honcho": {
       "flake": false,
       "locked": {
-        "lastModified": 1795118326,
-        "narHash": "sha256-jKv5WLb4AXiLqE7GHbWFaR5L9+z9PBjQV4qKnsZs88k=",
+        "lastModified": 1795625156,
+        "narHash": "sha256-TNdiH0WCIUXj6k21Ao/vePtxJ4O30XR+m9EN8XsmuSI=",
         "owner": "plastic-labs",
         "repo": "honcho",
-        "rev": "e212feef9bb0e085b2a660a0181d13234dbf858b",
+        "rev": "2addbf6231ea9cd318a5532b4156c095b6463217",
         "type": "github"
       },
       "original": {
         "owner": "plastic-labs",
-        "ref": "v3.6.2",
+        "ref": "v3.7.0",
         "repo": "honcho",
         "type": "github"
       }
