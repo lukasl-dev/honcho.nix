@@ -6,7 +6,7 @@
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
 
     honcho = {
-      url = "github:plastic-labs/honcho/v3.7.0";
+      url = "github:plastic-labs/honcho/v3.8.0";
       flake = false;
     };
 
